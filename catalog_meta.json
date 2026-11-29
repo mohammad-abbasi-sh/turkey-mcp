@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "note": "Per-server catalog metadata: categories, authored FA/TR strings, first-seen dates (from versioned platform files), PyPI versions, health flags. Updated by add_server.py on every factory run.",
   "servers": {
     "tcmb-mcp": {
@@ -1984,6 +1984,58 @@
       "version": "pending",
       "health": "verified",
       "last_checked": "2026-11-28"
+    },
+    "defacto-mcp": {
+      "cat": "shopping",
+      "color": "#0E7490",
+      "letter": "👗",
+      "featured": false,
+      "account": false,
+      "added": 43,
+      "desc_fa": "خرده‌فروش بزرگ مد ترکیه، دفاکتو (بیش از ۵۰۰ فروشگاه در ۱۰۰ کشور، از ۲۰۰۴): جست‌وجوی محصول با کلیدواژهٔ ترکی (۷۱۶ پیراهن)، جزئیات کامل یک محصول (قیمت لیست / تخفیف‌دار / کمپین به لیر، سایزها با موجودی هر سایز، رنگ‌ها، مشخصات و نظرات)، فهرست ۲۴۰ دسته، آمار قیمت یک جست‌وجو و مکان‌یاب فروشگاه‌ها (۸۴ فروشگاه در استانبول).",
+      "desc_tr": "Türkiye'nin büyük moda perakendecisi DeFacto (100 ülkede 500+ mağaza, 2004'ten beri): Türkçe anahtar kelimeyle ürün arama (716 elbise), bir ürünün tam detayı (liste / indirimli / kampanya fiyatları TL, beden başına stoklu bedenler, renkler, özellikler ve yorumlar), 240 kategorilik dizin, bir arama için fiyat istatistikleri ve mağaza bulucu (İstanbul'da 84 mağaza).",
+      "env": null,
+      "tools": {
+        "defacto_search_products": {
+          "s": "Search DeFacto products by keyword (Turkish), 24 per page",
+          "sf": "جست‌وجوی محصول با کلیدواژهٔ ترکی (۲۴ محصول در صفحه)",
+          "st": "Türkçe anahtar kelimeyle ürün arama (sayfa başına 24 ürün)"
+        },
+        "defacto_get_product": {
+          "s": "Full detail of one product (URL or path ending in -<id>): prices, sizes + stock, colours, description, attributes, reviews",
+          "sf": "جزئیات کامل یک محصول: قیمت‌ها، سایزها با موجودی، رنگ‌ها و مشخصات",
+          "st": "Bir ürünün tam detayı: fiyatlar, stoklu bedenler, renkler ve özellikler"
+        },
+        "defacto_list_categories": {
+          "s": "Full category directory from the public sitemap (240 categories, by department)",
+          "sf": "فهرست کامل دسته‌ها: ۲۴۰ دسته در دپارتمان‌ها",
+          "st": "Tam kategori dizini: departmanlarda 240 kategori"
+        },
+        "defacto_category_products": {
+          "s": "Products of one category (slug or URL), 24 per page",
+          "sf": "محصولات یک دسته (صفحه‌بندی)",
+          "st": "Bir kategorinin ürünleri (sayfalama)"
+        },
+        "defacto_price_stats": {
+          "s": "Price statistics for a search (first 24 results): min/median/mean/max, campaign share, average discount",
+          "sf": "آمار قیمت یک جست‌وجو (کمینه/میانه/میانگین/بیشینه، کمپین‌ها)",
+          "st": "Bir arama için fiyat istatistikleri (min/medyan/ortalama/maks, kampanyalar)"
+        },
+        "defacto_list_stores": {
+          "s": "DeFacto stores from the store locator, optional city filter (300+ stores)",
+          "sf": "فروشگاه‌های دفاکتو با فیلتر شهر (بیش از ۳۰۰ فروشگاه)",
+          "st": "Şehir filtreli DeFacto mağazaları (300+ mağaza)"
+        },
+        "defacto_health": {
+          "s": "Check whether defacto.com.tr is reachable right now",
+          "sf": "بررسی در دسترس بودن defacto.com.tr",
+          "st": "defacto.com.tr erişilebilir mi kontrolü"
+        }
+      },
+      "first_seen": "2026-11-29",
+      "version": "pending",
+      "health": "verified",
+      "last_checked": "2026-11-29"
     }
   }
 }
