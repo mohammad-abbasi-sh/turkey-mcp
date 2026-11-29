@@ -1441,6 +1441,44 @@
      "summary": "Check whether cnnturk.com is reachable right now"
     }
    ]
+  },
+  {
+   "description": "Unofficial read-only MCP server for DeFacto — Türkiye's big fashion retailer (500+ stores in 100 countries, founded 2004): product search, full product detail, categories, price statistics and the store locator.",
+   "name": "defacto-mcp",
+   "pypi": "defacto-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/defacto-mcp",
+   "title": "DeFacto — product search, detail, categories & prices",
+   "title_tr": "DeFacto — ürün arama, ürün detayı, kategoriler ve fiyatlar",
+   "tools": [
+    {
+     "name": "defacto_search_products",
+     "summary": "Search DeFacto products by keyword (Turkish), 24 per page"
+    },
+    {
+     "name": "defacto_get_product",
+     "summary": "Full detail of one product (URL or path ending in -<id>): prices, sizes + stock, colours, description, attributes, reviews"
+    },
+    {
+     "name": "defacto_list_categories",
+     "summary": "Full category directory from the public sitemap (240 categories, by department)"
+    },
+    {
+     "name": "defacto_category_products",
+     "summary": "Products of one category (slug or URL), 24 per page"
+    },
+    {
+     "name": "defacto_price_stats",
+     "summary": "Price statistics for a search (first 24 results): min/median/mean/max, campaign share, average discount"
+    },
+    {
+     "name": "defacto_list_stores",
+     "summary": "DeFacto stores from the store locator, optional city filter (300+ stores)"
+    },
+    {
+     "name": "defacto_health",
+     "summary": "Check whether defacto.com.tr is reachable right now"
+    }
+   ]
   }
  ]
 }
