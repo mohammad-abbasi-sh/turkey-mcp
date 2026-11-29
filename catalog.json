@@ -1,9 +1,9 @@
 {
   "catalog": "turkey-mcp",
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "counts": {
-    "servers": 42,
-    "tools": 253
+    "servers": 43,
+    "tools": 260
   },
   "site": "https://mohammad-abbasi-sh.github.io/turkey-mcp/",
   "license": "PolyForm Noncommercial 1.0.0",
@@ -2962,6 +2962,82 @@
           "description": "Check whether cnnturk.com is reachable right now",
           "descriptionFa": "بررسی در دسترس بودن cnnturk.com",
           "descriptionTr": "cnnturk.com erişilebilir mi kontrolü"
+        }
+      ]
+    },
+    {
+      "id": "defacto-mcp",
+      "name": "DeFacto — product search, detail, categories & prices",
+      "nameTr": "DeFacto — ürün arama, ürün detayı, kategoriler ve fiyatlar",
+      "summary": "Unofficial read-only MCP server for DeFacto — Türkiye's big fashion retailer (500+ stores in 100 countries, founded 2004): product search, full product detail, categories, price statistics and the store locator.",
+      "summaryFa": "خرده‌فروش بزرگ مد ترکیه، دفاکتو (بیش از ۵۰۰ فروشگاه در ۱۰۰ کشور، از ۲۰۰۴): جست‌وجوی محصول با کلیدواژهٔ ترکی (۷۱۶ پیراهن)، جزئیات کامل یک محصول (قیمت لیست / تخفیف‌دار / کمپین به لیر، سایزها با موجودی هر سایز، رنگ‌ها، مشخصات و نظرات)، فهرست ۲۴۰ دسته، آمار قیمت یک جست‌وجو و مکان‌یاب فروشگاه‌ها (۸۴ فروشگاه در استانبول).",
+      "summaryTr": "Türkiye'nin büyük moda perakendecisi DeFacto (100 ülkede 500+ mağaza, 2004'ten beri): Türkçe anahtar kelimeyle ürün arama (716 elbise), bir ürünün tam detayı (liste / indirimli / kampanya fiyatları TL, beden başına stoklu bedenler, renkler, özellikler ve yorumlar), 240 kategorilik dizin, bir arama için fiyat istatistikleri ve mağaza bulucu (İstanbul'da 84 mağaza).",
+      "category": "shopping",
+      "tags": [
+        "shopping",
+        "turkey",
+        "read-only"
+      ],
+      "source": "catalog",
+      "featured": false,
+      "accountActions": false,
+      "version": "pending",
+      "health": "verified",
+      "lastChecked": "2026-11-29",
+      "firstSeen": "2026-11-29",
+      "repo": "https://github.com/mohammad-abbasi-sh/defacto-mcp",
+      "pypi": "defacto-mcp",
+      "url": "https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/defacto-mcp",
+      "markdown": "https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/md/defacto-mcp",
+      "install": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "defacto-mcp"
+        ]
+      },
+      "tools": [
+        {
+          "name": "defacto_search_products",
+          "description": "Search DeFacto products by keyword (Turkish), 24 per page",
+          "descriptionFa": "جست‌وجوی محصول با کلیدواژهٔ ترکی (۲۴ محصول در صفحه)",
+          "descriptionTr": "Türkçe anahtar kelimeyle ürün arama (sayfa başına 24 ürün)"
+        },
+        {
+          "name": "defacto_get_product",
+          "description": "Full detail of one product (URL or path ending in -<id>): prices, sizes + stock, colours, description, attributes, reviews",
+          "descriptionFa": "جزئیات کامل یک محصول: قیمت‌ها، سایزها با موجودی، رنگ‌ها و مشخصات",
+          "descriptionTr": "Bir ürünün tam detayı: fiyatlar, stoklu bedenler, renkler ve özellikler"
+        },
+        {
+          "name": "defacto_list_categories",
+          "description": "Full category directory from the public sitemap (240 categories, by department)",
+          "descriptionFa": "فهرست کامل دسته‌ها: ۲۴۰ دسته در دپارتمان‌ها",
+          "descriptionTr": "Tam kategori dizini: departmanlarda 240 kategori"
+        },
+        {
+          "name": "defacto_category_products",
+          "description": "Products of one category (slug or URL), 24 per page",
+          "descriptionFa": "محصولات یک دسته (صفحه‌بندی)",
+          "descriptionTr": "Bir kategorinin ürünleri (sayfalama)"
+        },
+        {
+          "name": "defacto_price_stats",
+          "description": "Price statistics for a search (first 24 results): min/median/mean/max, campaign share, average discount",
+          "descriptionFa": "آمار قیمت یک جست‌وجو (کمینه/میانه/میانگین/بیشینه، کمپین‌ها)",
+          "descriptionTr": "Bir arama için fiyat istatistikleri (min/medyan/ortalama/maks, kampanyalar)"
+        },
+        {
+          "name": "defacto_list_stores",
+          "description": "DeFacto stores from the store locator, optional city filter (300+ stores)",
+          "descriptionFa": "فروشگاه‌های دفاکتو با فیلتر شهر (بیش از ۳۰۰ فروشگاه)",
+          "descriptionTr": "Şehir filtreli DeFacto mağazaları (300+ mağaza)"
+        },
+        {
+          "name": "defacto_health",
+          "description": "Check whether defacto.com.tr is reachable right now",
+          "descriptionFa": "بررسی در دسترس بودن defacto.com.tr",
+          "descriptionTr": "defacto.com.tr erişilebilir mi kontrolü"
         }
       ]
     }
