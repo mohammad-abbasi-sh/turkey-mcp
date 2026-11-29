@@ -1,6 +1,6 @@
 # Turkey MCP — full catalog
 
-> 42 MCP servers (253 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-11-28 from the live catalog.
+> 43 MCP servers (260 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-11-29 from the live catalog.
 
 ## How to use
 
@@ -849,3 +849,24 @@
 - `cnnturk_search_news`: Keyword search over today's breaking feed + 5 main sections
 - `cnnturk_list_sections`: News sections usable with cnnturk_section_news
 - `cnnturk_health`: Check whether cnnturk.com is reachable right now
+
+## defacto-mcp
+
+- Title: DeFacto — product search, detail, categories & prices
+- Category: shopping
+- Summary: Unofficial read-only MCP server for DeFacto — Türkiye's big fashion retailer (500+ stores in 100 countries, founded 2004): product search, full product detail, categories, price statistics and the store locator.
+- Repository: https://github.com/mohammad-abbasi-sh/defacto-mcp
+- PyPI: https://pypi.org/project/defacto-mcp/
+- Version: pending — health: verified — last checked: 2026-11-29 — in the catalog since: 2026-11-29
+- Install: `claude mcp add --transport stdio --scope user defacto -- uvx defacto-mcp`
+- Page: https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/defacto-mcp
+
+### Tools (7)
+
+- `defacto_search_products`: Search DeFacto products by keyword (Turkish), 24 per page
+- `defacto_get_product`: Full detail of one product (URL or path ending in -<id>): prices, sizes + stock, colours, description, attributes, reviews
+- `defacto_list_categories`: Full category directory from the public sitemap (240 categories, by department)
+- `defacto_category_products`: Products of one category (slug or URL), 24 per page
+- `defacto_price_stats`: Price statistics for a search (first 24 results): min/median/mean/max, campaign share, average discount
+- `defacto_list_stores`: DeFacto stores from the store locator, optional city filter (300+ stores)
+- `defacto_health`: Check whether defacto.com.tr is reachable right now
