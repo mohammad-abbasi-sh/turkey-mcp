@@ -257,6 +257,12 @@
       "args": [
         "cnnturk-mcp"
       ]
+    },
+    "defacto": {
+      "command": "uvx",
+      "args": [
+        "defacto-mcp"
+      ]
     }
   }
 }
