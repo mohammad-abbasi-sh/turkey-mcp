@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "note": "Per-server catalog metadata: categories, authored FA/TR strings, first-seen dates (from versioned platform files), PyPI versions, health flags. Updated by add_server.py on every factory run.",
   "servers": {
     "tcmb-mcp": {
@@ -2036,6 +2036,58 @@
       "version": "pending",
       "health": "verified",
       "last_checked": "2026-11-29"
+    },
+    "sabah-mcp": {
+      "cat": "news",
+      "color": "#DC2626",
+      "letter": "🗞️",
+      "featured": false,
+      "account": false,
+      "added": 44,
+      "desc_fa": "صباح، یکی از بزرگ‌ترین روزنامه‌های ملی ترکیه (رسانهٔ تورکواز، از ۱۹۸۵؛ حدود ۱۸ میلیون بازدید در ماه): تازه‌ترین خبرها از نقشهٔ سایت گوگل‌نیوز (۷۷۵ مورد اخیر با تیتر و تاریخ انتشار)، خبرهای فوری با ساعت، تیترهای ۱۱ بخش خبری، متن کامل مقاله (نویسنده، تاریخ و شمار واژه‌ها) و جست‌وجوی کلیدواژه در تیترها.",
+      "desc_tr": "Türkiye'nin en büyük ulusal gazetelerinden Sabah (Turkuvaz Medya, 1985'ten beri; ayda ~18 milyon ziyaret): Google Haberler site haritasından son haberler (başlık ve yayın tarihli 775 güncel öğe), saatli son dakika haberleri, 11 bölümün manşetleri, haberlerin tam metni (yazar, tarih ve kelime sayısı) ve başlıklarda anahtar kelime araması.",
+      "env": null,
+      "tools": {
+        "sabah_latest_news": {
+          "s": "Latest news from the Google News sitemap (~775 recent items): title, URL, section, publication date",
+          "sf": "تازه‌ترین خبرها از نقشهٔ سایت گوگل‌نیوز (۷۷۵ مورد اخیر)",
+          "st": "Google Haberler site haritasından son haberler (775 güncel öğe)"
+        },
+        "sabah_breaking_news": {
+          "s": "Breaking news (son dakika) with times: time, date, category, title, URL",
+          "sf": "خبرهای فوری با ساعت (سون داکیکا)",
+          "st": "Saatli son dakika haberleri"
+        },
+        "sabah_section_news": {
+          "s": "One section's latest articles (11 sections: gundem, ekonomi, dunya, spor, ...) — title + URL",
+          "sf": "تیترهای یک بخش خبری (۱۱ بخش)",
+          "st": "Bir bölümün manşetleri (11 bölüm)"
+        },
+        "sabah_get_article": {
+          "s": "Full text of one article (URL or path): headline, author, dates, description, full body, word count",
+          "sf": "متن کامل یک خبر (با نشانی کامل)",
+          "st": "Bir haberin tam metni (tam URL ile)"
+        },
+        "sabah_search_news": {
+          "s": "Search recent news by title (Turkish keywords) — scans the sitemap's recent items",
+          "sf": "جست‌وجوی کلیدواژه در تیترهای اخیر",
+          "st": "Son başlıklarda anahtar kelime araması"
+        },
+        "sabah_list_sections": {
+          "s": "The verified news sections (11) with Turkish + English names, slug and URL",
+          "sf": "بخش‌های خبری صباح",
+          "st": "Sabah'ın haber bölümleri"
+        },
+        "sabah_health": {
+          "s": "Check whether sabah.com.tr is reachable right now",
+          "sf": "بررسی در دسترس بودن sabah.com.tr",
+          "st": "sabah.com.tr erişilebilir mi kontrolü"
+        }
+      },
+      "first_seen": "2026-11-30",
+      "version": "pending",
+      "health": "verified",
+      "last_checked": "2026-11-30"
     }
   }
 }
