@@ -263,6 +263,12 @@
       "args": [
         "defacto-mcp"
       ]
+    },
+    "sabah": {
+      "command": "uvx",
+      "args": [
+        "sabah-mcp"
+      ]
     }
   }
 }
