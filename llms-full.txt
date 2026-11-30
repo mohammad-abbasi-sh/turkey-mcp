@@ -1,6 +1,6 @@
 # Turkey MCP — full catalog
 
-> 43 MCP servers (260 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-11-29 from the live catalog.
+> 44 MCP servers (267 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-11-30 from the live catalog.
 
 ## How to use
 
@@ -870,3 +870,24 @@
 - `defacto_price_stats`: Price statistics for a search (first 24 results): min/median/mean/max, campaign share, average discount
 - `defacto_list_stores`: DeFacto stores from the store locator, optional city filter (300+ stores)
 - `defacto_health`: Check whether defacto.com.tr is reachable right now
+
+## sabah-mcp
+
+- Title: Sabah — latest news, breaking news, sections & full articles
+- Category: news
+- Summary: Unofficial read-only MCP server for Sabah — one of Turkey's biggest national newspapers (Turkuvaz Media, founded 1985; ~18M visits/month): latest news, breaking news, section listings, full article text and title search.
+- Repository: https://github.com/mohammad-abbasi-sh/sabah-mcp
+- PyPI: https://pypi.org/project/sabah-mcp/
+- Version: pending — health: verified — last checked: 2026-11-30 — in the catalog since: 2026-11-30
+- Install: `claude mcp add --transport stdio --scope user sabah -- uvx sabah-mcp`
+- Page: https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/sabah-mcp
+
+### Tools (7)
+
+- `sabah_latest_news`: Latest news from the Google News sitemap (~775 recent items): title, URL, section, publication date
+- `sabah_breaking_news`: Breaking news (son dakika) with times: time, date, category, title, URL
+- `sabah_section_news`: One section's latest articles (11 sections: gundem, ekonomi, dunya, spor, ...) — title + URL
+- `sabah_get_article`: Full text of one article (URL or path): headline, author, dates, description, full body, word count
+- `sabah_search_news`: Search recent news by title (Turkish keywords) — scans the sitemap's recent items
+- `sabah_list_sections`: The verified news sections (11) with Turkish + English names, slug and URL
+- `sabah_health`: Check whether sabah.com.tr is reachable right now
