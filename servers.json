@@ -1479,6 +1479,44 @@
      "summary": "Check whether defacto.com.tr is reachable right now"
     }
    ]
+  },
+  {
+   "description": "Unofficial read-only MCP server for Sabah — one of Turkey's biggest national newspapers (Turkuvaz Media, founded 1985; ~18M visits/month): latest news, breaking news, section listings, full article text and title search.",
+   "name": "sabah-mcp",
+   "pypi": "sabah-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/sabah-mcp",
+   "title": "Sabah — latest news, breaking news, sections & full articles",
+   "title_tr": "Sabah — son haberler, son dakika, bölümler ve tam metin haberler",
+   "tools": [
+    {
+     "name": "sabah_latest_news",
+     "summary": "Latest news from the Google News sitemap (~775 recent items): title, URL, section, publication date"
+    },
+    {
+     "name": "sabah_breaking_news",
+     "summary": "Breaking news (son dakika) with times: time, date, category, title, URL"
+    },
+    {
+     "name": "sabah_section_news",
+     "summary": "One section's latest articles (11 sections: gundem, ekonomi, dunya, spor, ...) — title + URL"
+    },
+    {
+     "name": "sabah_get_article",
+     "summary": "Full text of one article (URL or path): headline, author, dates, description, full body, word count"
+    },
+    {
+     "name": "sabah_search_news",
+     "summary": "Search recent news by title (Turkish keywords) — scans the sitemap's recent items"
+    },
+    {
+     "name": "sabah_list_sections",
+     "summary": "The verified news sections (11) with Turkish + English names, slug and URL"
+    },
+    {
+     "name": "sabah_health",
+     "summary": "Check whether sabah.com.tr is reachable right now"
+    }
+   ]
   }
  ]
 }
