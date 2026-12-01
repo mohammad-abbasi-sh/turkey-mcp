@@ -1,6 +1,6 @@
 # Turkey MCP — full catalog
 
-> 44 MCP servers (267 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-11-30 from the live catalog.
+> 45 MCP servers (276 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-12-01 from the live catalog.
 
 ## How to use
 
@@ -891,3 +891,26 @@
 - `sabah_search_news`: Search recent news by title (Turkish keywords) — scans the sitemap's recent items
 - `sabah_list_sections`: The verified news sections (11) with Turkish + English names, slug and URL
 - `sabah_health`: Check whether sabah.com.tr is reachable right now
+
+## gratis-mcp
+
+- Title: Gratis — product search, detail, reviews, categories, brands, prices & stores
+- Category: shopping
+- Summary: Unofficial read-only MCP server for Gratis — Türkiye's #1 personal-care & cosmetics retail chain (800+ stores in 81 provinces, founded 2009; 486 brands, 19.5M+ Gratis Kart members): product search, full product detail, reviews, category listings, the category tree, the brand directory, price statistics and the store locator.
+- Repository: https://github.com/mohammad-abbasi-sh/gratis-mcp
+- PyPI: https://pypi.org/project/gratis-mcp/
+- Version: pending — health: verified — last checked: 2026-12-01 — in the catalog since: 2026-12-01
+- Install: `claude mcp add --transport stdio --scope user gratis -- uvx gratis-mcp`
+- Page: https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/gratis-mcp
+
+### Tools (9)
+
+- `gratis_search_products`: Search products by keyword (Turkish), e.g. şampuan — 24 products per page with prices in TRY, Gratis Kart price, stock status and review counts
+- `gratis_get_product`: Full detail of one product (numeric id): prices in TRY, stock status, categories, description, features, review summary, view/sales counts, variants and images
+- `gratis_product_reviews`: Reviews of one product: total count, average rating and the review list (rating, comment, reviewer, date)
+- `gratis_category_products`: Products of one category (id from the tree, e.g. 502 Cilt Bakım) — 24 per page
+- `gratis_list_categories`: The full nested category tree: 14 top-level departments with subcategories down to leaf level
+- `gratis_list_brands`: The brand directory (486 brands): name + numeric id, optional name filter
+- `gratis_price_stats`: Price statistics for a search (first 24 results): min / median / mean / max in TRY, cheapest / most expensive, discount share, top categories
+- `gratis_list_stores`: Gratis stores (926): name, city, address, phone, store type, returns, coordinates and opening hours — optional city filter
+- `gratis_health`: Check whether the Gratis API is reachable right now
