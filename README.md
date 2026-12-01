@@ -55,6 +55,7 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [cnnturk-mcp](https://github.com/mohammad-abbasi-sh/cnnturk-mcp) | www.cnnturk.com (CNN Türk) — latest breaking news, homepage headlines, headlines by section, full articles & keyword search | 7 | `uvx cnnturk-mcp` |
 | [defacto-mcp](https://github.com/mohammad-abbasi-sh/defacto-mcp) | www.defacto.com.tr (DeFacto) — product search, full detail, categories, price stats & store locator | 7 | `uvx defacto-mcp` |
 | [sabah-mcp](https://github.com/mohammad-abbasi-sh/sabah-mcp) | www.sabah.com.tr (Sabah) — latest news, breaking news, headlines by section, full articles & keyword search | 7 | `uvx sabah-mcp` |
+| [gratis-mcp](https://github.com/mohammad-abbasi-sh/gratis-mcp) | www.gratis.com (Gratis) — product search, full detail, reviews, categories, brands, price stats & store locator | 9 | `uvx gratis-mcp` |
 
 *One new server every day. Each server ships with tests, fixtures and trilingual docs.*
 
