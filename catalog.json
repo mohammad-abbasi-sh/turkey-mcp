@@ -1,9 +1,9 @@
 {
   "catalog": "turkey-mcp",
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "counts": {
-    "servers": 44,
-    "tools": 267
+    "servers": 45,
+    "tools": 276
   },
   "site": "https://mohammad-abbasi-sh.github.io/turkey-mcp/",
   "license": "PolyForm Noncommercial 1.0.0",
@@ -3114,6 +3114,94 @@
           "description": "Check whether sabah.com.tr is reachable right now",
           "descriptionFa": "بررسی در دسترس بودن sabah.com.tr",
           "descriptionTr": "sabah.com.tr erişilebilir mi kontrolü"
+        }
+      ]
+    },
+    {
+      "id": "gratis-mcp",
+      "name": "Gratis — product search, detail, reviews, categories, brands, prices & stores",
+      "nameTr": "Gratis — ürün arama, ürün detayı, yorumlar, kategoriler, markalar, fiyatlar ve mağazalar",
+      "summary": "Unofficial read-only MCP server for Gratis — Türkiye's #1 personal-care & cosmetics retail chain (800+ stores in 81 provinces, founded 2009; 486 brands, 19.5M+ Gratis Kart members): product search, full product detail, reviews, category listings, the category tree, the brand directory, price statistics and the store locator.",
+      "summaryFa": "گراتیس، بزرگ‌ترین زنجیرهٔ مراقبت شخصی و لوازم آرایشی ترکیه (بیش از ۸۰۰ فروشگاه در ۸۱ استان، از ۲۰۰۹؛ ۴۸۶ برند، بیش از ۱۹٫۵ میلیون عضو Gratis Kart): جست‌وجوی محصول با کلیدواژهٔ ترکی (۷۱۹ شامپو)، جزئیات کامل یک محصول (قیمت قفسه / لیست / کارت گراتیس به لیر، وضعیت موجودی، مشخصات، نظرات و آمار بازدید/فروش)، نظرات محصول، محصولات یک دسته (۲٬۰۱۴ محصول در مراقبت پوست)، درخت کامل دسته‌بندی (۱۴ دپارتمان)، فهرست ۴۸۶ برند، آمار قیمت یک جست‌وجو و مکان‌یاب فروشگاه‌ها (۲۶۸ فروشگاه در استانبول).",
+      "summaryTr": "Türkiye'nin 1 numaralı kişisel bakım ve kozmetik zinciri Gratis (81 ilde 800+ mağaza, 2009'dan beri; 486 marka, 19,5 milyondan fazla Gratis Kart üyesi): Türkçe anahtar kelimeyle ürün arama (719 şampuan), bir ürünün tam detayı (raf / liste / Gratis Kart fiyatları TL, stok durumu, özellikler, yorumlar ve görüntülenme/satış istatistikleri), ürün yorumları, bir kategorinin ürünleri (Cilt Bakım'da 2.014 ürün), tam kategori ağacı (14 departman), 486 markalık dizin, bir arama için fiyat istatistikleri ve mağaza bulucu (İstanbul'da 268 mağaza).",
+      "category": "shopping",
+      "tags": [
+        "shopping",
+        "turkey",
+        "read-only"
+      ],
+      "source": "catalog",
+      "featured": false,
+      "accountActions": false,
+      "version": "pending",
+      "health": "verified",
+      "lastChecked": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "repo": "https://github.com/mohammad-abbasi-sh/gratis-mcp",
+      "pypi": "gratis-mcp",
+      "url": "https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/gratis-mcp",
+      "markdown": "https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/md/gratis-mcp",
+      "install": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "gratis-mcp"
+        ]
+      },
+      "tools": [
+        {
+          "name": "gratis_search_products",
+          "description": "Search products by keyword (Turkish), e.g. şampuan — 24 products per page with prices in TRY, Gratis Kart price, stock status and review counts",
+          "descriptionFa": "جست‌وجوی محصول با کلیدواژهٔ ترکی (۲۴ محصول در صفحه)",
+          "descriptionTr": "Türkçe anahtar kelimeyle ürün arama (sayfa başına 24 ürün)"
+        },
+        {
+          "name": "gratis_get_product",
+          "description": "Full detail of one product (numeric id): prices in TRY, stock status, categories, description, features, review summary, view/sales counts, variants and images",
+          "descriptionFa": "جزئیات کامل یک محصول: قیمت‌ها، موجودی، مشخصات، نظرات و آمار",
+          "descriptionTr": "Bir ürünün tam detayı: fiyatlar, stok, özellikler, yorumlar ve istatistikler"
+        },
+        {
+          "name": "gratis_product_reviews",
+          "description": "Reviews of one product: total count, average rating and the review list (rating, comment, reviewer, date)",
+          "descriptionFa": "نظرات یک محصول (تعداد، میانگین امتیاز و متن‌ها)",
+          "descriptionTr": "Bir ürünün yorumları (sayı, ortalama puan ve metinler)"
+        },
+        {
+          "name": "gratis_category_products",
+          "description": "Products of one category (id from the tree, e.g. 502 Cilt Bakım) — 24 per page",
+          "descriptionFa": "محصولات یک دسته (صفحه‌بندی)",
+          "descriptionTr": "Bir kategorinin ürünleri (sayfalama)"
+        },
+        {
+          "name": "gratis_list_categories",
+          "description": "The full nested category tree: 14 top-level departments with subcategories down to leaf level",
+          "descriptionFa": "درخت کامل دسته‌بندی: ۱۴ دپارتمان با زیردسته‌ها",
+          "descriptionTr": "Tam kategori ağacı: 14 departman ve alt kategorileri"
+        },
+        {
+          "name": "gratis_list_brands",
+          "description": "The brand directory (486 brands): name + numeric id, optional name filter",
+          "descriptionFa": "فهرست برندها: ۴۸۶ برند با شناسه",
+          "descriptionTr": "Marka dizini: kimlikleriyle 486 marka"
+        },
+        {
+          "name": "gratis_price_stats",
+          "description": "Price statistics for a search (first 24 results): min / median / mean / max in TRY, cheapest / most expensive, discount share, top categories",
+          "descriptionFa": "آمار قیمت یک جست‌وجو (کمینه/میانه/میانگین/بیشینه، لیر)",
+          "descriptionTr": "Bir arama için fiyat istatistikleri (min/medyan/ortalama/maks, TL)"
+        },
+        {
+          "name": "gratis_list_stores",
+          "description": "Gratis stores (926): name, city, address, phone, store type, returns, coordinates and opening hours — optional city filter",
+          "descriptionFa": "فروشگاه‌های گراتیس با فیلتر شهر (۹۲۶ فروشگاه)",
+          "descriptionTr": "Şehir filtreli Gratis mağazaları (926 mağaza)"
+        },
+        {
+          "name": "gratis_health",
+          "description": "Check whether the Gratis API is reachable right now",
+          "descriptionFa": "بررسی در دسترس بودن API گراتیس",
+          "descriptionTr": "Gratis API'sine erişilebilir mi kontrolü"
         }
       ]
     }
