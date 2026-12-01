@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "note": "Per-server catalog metadata: categories, authored FA/TR strings, first-seen dates (from versioned platform files), PyPI versions, health flags. Updated by add_server.py on every factory run.",
   "servers": {
     "tcmb-mcp": {
@@ -2088,6 +2088,68 @@
       "version": "pending",
       "health": "verified",
       "last_checked": "2026-11-30"
+    },
+    "gratis-mcp": {
+      "cat": "shopping",
+      "color": "#DB2777",
+      "letter": "💄",
+      "featured": false,
+      "account": false,
+      "added": 45,
+      "desc_fa": "گراتیس، بزرگ‌ترین زنجیرهٔ مراقبت شخصی و لوازم آرایشی ترکیه (بیش از ۸۰۰ فروشگاه در ۸۱ استان، از ۲۰۰۹؛ ۴۸۶ برند، بیش از ۱۹٫۵ میلیون عضو Gratis Kart): جست‌وجوی محصول با کلیدواژهٔ ترکی (۷۱۹ شامپو)، جزئیات کامل یک محصول (قیمت قفسه / لیست / کارت گراتیس به لیر، وضعیت موجودی، مشخصات، نظرات و آمار بازدید/فروش)، نظرات محصول، محصولات یک دسته (۲٬۰۱۴ محصول در مراقبت پوست)، درخت کامل دسته‌بندی (۱۴ دپارتمان)، فهرست ۴۸۶ برند، آمار قیمت یک جست‌وجو و مکان‌یاب فروشگاه‌ها (۲۶۸ فروشگاه در استانبول).",
+      "desc_tr": "Türkiye'nin 1 numaralı kişisel bakım ve kozmetik zinciri Gratis (81 ilde 800+ mağaza, 2009'dan beri; 486 marka, 19,5 milyondan fazla Gratis Kart üyesi): Türkçe anahtar kelimeyle ürün arama (719 şampuan), bir ürünün tam detayı (raf / liste / Gratis Kart fiyatları TL, stok durumu, özellikler, yorumlar ve görüntülenme/satış istatistikleri), ürün yorumları, bir kategorinin ürünleri (Cilt Bakım'da 2.014 ürün), tam kategori ağacı (14 departman), 486 markalık dizin, bir arama için fiyat istatistikleri ve mağaza bulucu (İstanbul'da 268 mağaza).",
+      "env": null,
+      "tools": {
+        "gratis_search_products": {
+          "s": "Search products by keyword (Turkish), e.g. şampuan — 24 products per page with prices in TRY, Gratis Kart price, stock status and review counts",
+          "sf": "جست‌وجوی محصول با کلیدواژهٔ ترکی (۲۴ محصول در صفحه)",
+          "st": "Türkçe anahtar kelimeyle ürün arama (sayfa başına 24 ürün)"
+        },
+        "gratis_get_product": {
+          "s": "Full detail of one product (numeric id): prices in TRY, stock status, categories, description, features, review summary, view/sales counts, variants and images",
+          "sf": "جزئیات کامل یک محصول: قیمت‌ها، موجودی، مشخصات، نظرات و آمار",
+          "st": "Bir ürünün tam detayı: fiyatlar, stok, özellikler, yorumlar ve istatistikler"
+        },
+        "gratis_product_reviews": {
+          "s": "Reviews of one product: total count, average rating and the review list (rating, comment, reviewer, date)",
+          "sf": "نظرات یک محصول (تعداد، میانگین امتیاز و متن‌ها)",
+          "st": "Bir ürünün yorumları (sayı, ortalama puan ve metinler)"
+        },
+        "gratis_category_products": {
+          "s": "Products of one category (id from the tree, e.g. 502 Cilt Bakım) — 24 per page",
+          "sf": "محصولات یک دسته (صفحه‌بندی)",
+          "st": "Bir kategorinin ürünleri (sayfalama)"
+        },
+        "gratis_list_categories": {
+          "s": "The full nested category tree: 14 top-level departments with subcategories down to leaf level",
+          "sf": "درخت کامل دسته‌بندی: ۱۴ دپارتمان با زیردسته‌ها",
+          "st": "Tam kategori ağacı: 14 departman ve alt kategorileri"
+        },
+        "gratis_list_brands": {
+          "s": "The brand directory (486 brands): name + numeric id, optional name filter",
+          "sf": "فهرست برندها: ۴۸۶ برند با شناسه",
+          "st": "Marka dizini: kimlikleriyle 486 marka"
+        },
+        "gratis_price_stats": {
+          "s": "Price statistics for a search (first 24 results): min / median / mean / max in TRY, cheapest / most expensive, discount share, top categories",
+          "sf": "آمار قیمت یک جست‌وجو (کمینه/میانه/میانگین/بیشینه، لیر)",
+          "st": "Bir arama için fiyat istatistikleri (min/medyan/ortalama/maks, TL)"
+        },
+        "gratis_list_stores": {
+          "s": "Gratis stores (926): name, city, address, phone, store type, returns, coordinates and opening hours — optional city filter",
+          "sf": "فروشگاه‌های گراتیس با فیلتر شهر (۹۲۶ فروشگاه)",
+          "st": "Şehir filtreli Gratis mağazaları (926 mağaza)"
+        },
+        "gratis_health": {
+          "s": "Check whether the Gratis API is reachable right now",
+          "sf": "بررسی در دسترس بودن API گراتیس",
+          "st": "Gratis API'sine erişilebilir mi kontrolü"
+        }
+      },
+      "first_seen": "2026-12-01",
+      "version": "pending",
+      "health": "verified",
+      "last_checked": "2026-12-01"
     }
   }
 }
