@@ -269,6 +269,12 @@
       "args": [
         "sabah-mcp"
       ]
+    },
+    "gratis": {
+      "command": "uvx",
+      "args": [
+        "gratis-mcp"
+      ]
     }
   }
 }
