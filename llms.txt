@@ -1,6 +1,6 @@
 # Turkey MCP
 
-> 44 MCP servers (267 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account.
+> 45 MCP servers (276 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account.
 
 > Start here — all-mcp is the main reference: one server containing all 60 MCP servers (Turkey 32, Germany 27, Bonbama 1), 324 tools behind a single config entry. Install only all-mcp (`claude mcp add --transport stdio --scope user all-mcp -- uvx all-mcp`) and it routes each question to the right server itself. Page: https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/all-mcp — repo: https://github.com/mohammad-abbasi-sh/all-mcp
 
@@ -48,6 +48,7 @@
 - [cnnturk-mcp](https://github.com/mohammad-abbasi-sh/cnnturk-mcp) ([.md](https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/md/cnnturk-mcp)): Unofficial read-only MCP server for CNN Türk — one of Türkiye's biggest TV news portals (15.9M visits/month, TR #68): latest breaking news, homepage headlines, headlines by 13 sections, full article text and keyword search. (7 tools)
 - [defacto-mcp](https://github.com/mohammad-abbasi-sh/defacto-mcp) ([.md](https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/md/defacto-mcp)): Unofficial read-only MCP server for DeFacto — Türkiye's big fashion retailer (500+ stores in 100 countries, founded 2004): product search, full product detail, categories, price statistics and the store locator. (7 tools)
 - [sabah-mcp](https://github.com/mohammad-abbasi-sh/sabah-mcp) ([.md](https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/md/sabah-mcp)): Unofficial read-only MCP server for Sabah — one of Turkey's biggest national newspapers (Turkuvaz Media, founded 1985; ~18M visits/month): latest news, breaking news, section listings, full article text and title search. (7 tools)
+- [gratis-mcp](https://github.com/mohammad-abbasi-sh/gratis-mcp) ([.md](https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/md/gratis-mcp)): Unofficial read-only MCP server for Gratis — Türkiye's #1 personal-care & cosmetics retail chain (800+ stores in 81 provinces, founded 2009; 486 brands, 19.5M+ Gratis Kart members): product search, full product detail, reviews, category listings, the category tree, the brand directory, price statistics and the store locator. (9 tools)
 
 ## Install
 
