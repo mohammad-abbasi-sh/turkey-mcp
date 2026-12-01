@@ -1517,6 +1517,52 @@
      "summary": "Check whether sabah.com.tr is reachable right now"
     }
    ]
+  },
+  {
+   "description": "Unofficial read-only MCP server for Gratis — Türkiye's #1 personal-care & cosmetics retail chain (800+ stores in 81 provinces, founded 2009; 486 brands, 19.5M+ Gratis Kart members): product search, full product detail, reviews, category listings, the category tree, the brand directory, price statistics and the store locator.",
+   "name": "gratis-mcp",
+   "pypi": "gratis-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/gratis-mcp",
+   "title": "Gratis — product search, detail, reviews, categories, brands, prices & stores",
+   "title_tr": "Gratis — ürün arama, ürün detayı, yorumlar, kategoriler, markalar, fiyatlar ve mağazalar",
+   "tools": [
+    {
+     "name": "gratis_search_products",
+     "summary": "Search products by keyword (Turkish), e.g. şampuan — 24 products per page with prices in TRY, Gratis Kart price, stock status and review counts"
+    },
+    {
+     "name": "gratis_get_product",
+     "summary": "Full detail of one product (numeric id): prices in TRY, stock status, categories, description, features, review summary, view/sales counts, variants and images"
+    },
+    {
+     "name": "gratis_product_reviews",
+     "summary": "Reviews of one product: total count, average rating and the review list (rating, comment, reviewer, date)"
+    },
+    {
+     "name": "gratis_category_products",
+     "summary": "Products of one category (id from the tree, e.g. 502 Cilt Bakım) — 24 per page"
+    },
+    {
+     "name": "gratis_list_categories",
+     "summary": "The full nested category tree: 14 top-level departments with subcategories down to leaf level"
+    },
+    {
+     "name": "gratis_list_brands",
+     "summary": "The brand directory (486 brands): name + numeric id, optional name filter"
+    },
+    {
+     "name": "gratis_price_stats",
+     "summary": "Price statistics for a search (first 24 results): min / median / mean / max in TRY, cheapest / most expensive, discount share, top categories"
+    },
+    {
+     "name": "gratis_list_stores",
+     "summary": "Gratis stores (926): name, city, address, phone, store type, returns, coordinates and opening hours — optional city filter"
+    },
+    {
+     "name": "gratis_health",
+     "summary": "Check whether the Gratis API is reachable right now"
+    }
+   ]
   }
  ]
 }
