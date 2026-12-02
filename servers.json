@@ -1563,6 +1563,56 @@
      "summary": "Check whether the Gratis API is reachable right now"
     }
    ]
+  },
+  {
+   "description": "Unofficial read-only MCP server for Watsons Türkiye — product search, full product detail, reviews, categories, brands, prices and stores.",
+   "name": "watsons-mcp",
+   "pypi": "watsons-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/watsons-mcp",
+   "title": "Watsons Türkiye — products, prices & stores",
+   "title_tr": "Watsons Türkiye — ürünler, fiyatlar ve mağazalar",
+   "tools": [
+    {
+     "name": "watsons_search_products",
+     "summary": "Search products by Turkish keyword (sitemap match, 8,325 products)"
+    },
+    {
+     "name": "watsons_get_product",
+     "summary": "Full detail of one product: price, stock, rating, categories, description"
+    },
+    {
+     "name": "watsons_product_reviews",
+     "summary": "Reviews of one product: rating, headline, comment, alias, date"
+    },
+    {
+     "name": "watsons_category_products",
+     "summary": "Products of one category (first page, 28 products with prices)"
+    },
+    {
+     "name": "watsons_list_categories",
+     "summary": "Full category directory (834 categories), optional top filter"
+    },
+    {
+     "name": "watsons_list_brands",
+     "summary": "Brand directory (497 brands), optional name filter"
+    },
+    {
+     "name": "watsons_brand_products",
+     "summary": "Products of one brand (first page, 28 products with prices)"
+    },
+    {
+     "name": "watsons_list_stores",
+     "summary": "Watsons stores (541), optional city filter"
+    },
+    {
+     "name": "watsons_price_stats",
+     "summary": "Price statistics for one category (min/median/mean/max, TRY)"
+    },
+    {
+     "name": "watsons_health",
+     "summary": "Check whether Watsons is reachable right now"
+    }
+   ]
   }
  ]
 }
