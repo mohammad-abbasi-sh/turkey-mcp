@@ -1,6 +1,6 @@
 # Turkey MCP — full catalog
 
-> 45 MCP servers (276 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-12-01 from the live catalog.
+> 46 MCP servers (286 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-12-02 from the live catalog.
 
 ## How to use
 
@@ -914,3 +914,27 @@
 - `gratis_price_stats`: Price statistics for a search (first 24 results): min / median / mean / max in TRY, cheapest / most expensive, discount share, top categories
 - `gratis_list_stores`: Gratis stores (926): name, city, address, phone, store type, returns, coordinates and opening hours — optional city filter
 - `gratis_health`: Check whether the Gratis API is reachable right now
+
+## watsons-mcp
+
+- Title: Watsons Türkiye — products, prices & stores
+- Category: shopping
+- Summary: Unofficial read-only MCP server for Watsons Türkiye — product search, full product detail, reviews, categories, brands, prices and stores.
+- Repository: https://github.com/mohammad-abbasi-sh/watsons-mcp
+- PyPI: https://pypi.org/project/watsons-mcp/
+- Version: pending — health: verified — last checked: 2026-12-02 — in the catalog since: 2026-12-02
+- Install: `claude mcp add --transport stdio --scope user watsons -- uvx watsons-mcp`
+- Page: https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/watsons-mcp
+
+### Tools (10)
+
+- `watsons_search_products`: Search products by Turkish keyword (sitemap match, 8,325 products)
+- `watsons_get_product`: Full detail of one product: price, stock, rating, categories, description
+- `watsons_product_reviews`: Reviews of one product: rating, headline, comment, alias, date
+- `watsons_category_products`: Products of one category (first page, 28 products with prices)
+- `watsons_list_categories`: Full category directory (834 categories), optional top filter
+- `watsons_list_brands`: Brand directory (497 brands), optional name filter
+- `watsons_brand_products`: Products of one brand (first page, 28 products with prices)
+- `watsons_list_stores`: Watsons stores (541), optional city filter
+- `watsons_price_stats`: Price statistics for one category (min/median/mean/max, TRY)
+- `watsons_health`: Check whether Watsons is reachable right now
