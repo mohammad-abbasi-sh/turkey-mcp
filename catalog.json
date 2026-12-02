@@ -1,9 +1,9 @@
 {
   "catalog": "turkey-mcp",
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "counts": {
-    "servers": 45,
-    "tools": 276
+    "servers": 46,
+    "tools": 286
   },
   "site": "https://mohammad-abbasi-sh.github.io/turkey-mcp/",
   "license": "PolyForm Noncommercial 1.0.0",
@@ -3202,6 +3202,100 @@
           "description": "Check whether the Gratis API is reachable right now",
           "descriptionFa": "بررسی در دسترس بودن API گراتیس",
           "descriptionTr": "Gratis API'sine erişilebilir mi kontrolü"
+        }
+      ]
+    },
+    {
+      "id": "watsons-mcp",
+      "name": "Watsons Türkiye — products, prices & stores",
+      "nameTr": "Watsons Türkiye — ürünler, fiyatlar ve mağazalar",
+      "summary": "Unofficial read-only MCP server for Watsons Türkiye — product search, full product detail, reviews, categories, brands, prices and stores.",
+      "summaryFa": "واتسونز، دومین زنجیرهٔ بزرگ بهداشت و زیبایی ترکیه (۵۰۰ فروشگاه در ۷۱ شهر، از ۲۰۰۵؛ گروه AS Watson): جست‌وجوی محصول با کلیدواژهٔ ترکی (۳۶۰ شامپو در نقشهٔ سایت)، جزئیات کامل یک محصول (قیمت قفسه به لیر، موجودی، امتیاز، دسته‌ها و توضیحات)، نظرات واقعی محصول، محصولات یک دسته با قیمت (۲۸ محصول در صفحهٔ اول)، فهرست ۸۳۴ دسته و ۴۹۷ برند، آمار قیمت یک دسته و مکان‌یاب فروشگاه‌ها (۵۴۱ فروشگاه با ساعت کاری). محدودیت صادقانه: جست‌وجوی خود سایت از کار افتاده است (فهرست Solr آن گم شده) و فهرست‌ها فقط صفحهٔ اول را نشان می‌دهند.",
+      "summaryTr": "Türkiye'nin 2 numaralı sağlık & güzellik zinciri Watsons (71 ilde 500 mağaza, 2005'ten beri; AS Watson Group): Türkçe anahtar kelimeyle ürün arama (site haritasında 360 şampuan), bir ürünün tam detayı (TL raf fiyatı, stok, puan, kategoriler ve açıklama), gerçek ürün yorumları, fiyatlı kategori ürünleri (ilk sayfada 28 ürün), 834 kategorilik dizin ve 497 markalık dizin, bir kategori için fiyat istatistikleri ve mağaza bulucu (açılış saatleriyle 541 mağaza). Dürüst sınır: sitenin kendi araması çalışmıyor (Solr dizini kayıp) ve listeler yalnızca ilk sayfayı gösterir.",
+      "category": "shopping",
+      "tags": [
+        "shopping",
+        "turkey",
+        "read-only"
+      ],
+      "source": "catalog",
+      "featured": false,
+      "accountActions": false,
+      "version": "pending",
+      "health": "verified",
+      "lastChecked": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "repo": "https://github.com/mohammad-abbasi-sh/watsons-mcp",
+      "pypi": "watsons-mcp",
+      "url": "https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/watsons-mcp",
+      "markdown": "https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/md/watsons-mcp",
+      "install": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "watsons-mcp"
+        ]
+      },
+      "tools": [
+        {
+          "name": "watsons_search_products",
+          "description": "Search products by Turkish keyword (sitemap match, 8,325 products)",
+          "descriptionFa": "جست‌وجوی محصول با کلیدواژهٔ ترکی (تطابق با نقشهٔ سایت، ۸٬۳۲۵ محصول)",
+          "descriptionTr": "Türkçe anahtar kelimeyle ürün arama (site haritası eşleşmesi, 8.325 ürün)"
+        },
+        {
+          "name": "watsons_get_product",
+          "description": "Full detail of one product: price, stock, rating, categories, description",
+          "descriptionFa": "جزئیات کامل یک محصول: قیمت، موجودی، امتیاز، دسته‌ها و توضیحات",
+          "descriptionTr": "Bir ürünün tam detayı: fiyat, stok, puan, kategoriler ve açıklama"
+        },
+        {
+          "name": "watsons_product_reviews",
+          "description": "Reviews of one product: rating, headline, comment, alias, date",
+          "descriptionFa": "نظرات یک محصول (امتیاز، تیتر، متن و تاریخ)",
+          "descriptionTr": "Bir ürünün yorumları (puan, başlık, metin ve tarih)"
+        },
+        {
+          "name": "watsons_category_products",
+          "description": "Products of one category (first page, 28 products with prices)",
+          "descriptionFa": "محصولات یک دسته با قیمت (صفحهٔ اول، ۲۸ محصول)",
+          "descriptionTr": "Bir kategorinin fiyatlı ürünleri (ilk sayfa, 28 ürün)"
+        },
+        {
+          "name": "watsons_list_categories",
+          "description": "Full category directory (834 categories), optional top filter",
+          "descriptionFa": "فهرست کامل دسته‌ها: ۸۳۴ دسته",
+          "descriptionTr": "Tam kategori dizini: 834 kategori"
+        },
+        {
+          "name": "watsons_list_brands",
+          "description": "Brand directory (497 brands), optional name filter",
+          "descriptionFa": "فهرست برندها: ۴۹۷ برند",
+          "descriptionTr": "Marka dizini: 497 marka"
+        },
+        {
+          "name": "watsons_brand_products",
+          "description": "Products of one brand (first page, 28 products with prices)",
+          "descriptionFa": "محصولات یک برند با قیمت (صفحهٔ اول، ۲۸ محصول)",
+          "descriptionTr": "Bir markanın fiyatlı ürünleri (ilk sayfa, 28 ürün)"
+        },
+        {
+          "name": "watsons_list_stores",
+          "description": "Watsons stores (541), optional city filter",
+          "descriptionFa": "فروشگاه‌های واتسونز با فیلتر شهر (۵۴۱ فروشگاه)",
+          "descriptionTr": "Şehir filtreli Watsons mağazaları (541 mağaza)"
+        },
+        {
+          "name": "watsons_price_stats",
+          "description": "Price statistics for one category (min/median/mean/max, TRY)",
+          "descriptionFa": "آمار قیمت یک دسته (کمینه/میانه/میانگین/بیشینه، لیر)",
+          "descriptionTr": "Bir kategori için fiyat istatistikleri (min/medyan/ortalama/maks, TL)"
+        },
+        {
+          "name": "watsons_health",
+          "description": "Check whether Watsons is reachable right now",
+          "descriptionFa": "بررسی در دسترس بودن watsons.com.tr",
+          "descriptionTr": "watsons.com.tr erişilebilir mi kontrolü"
         }
       ]
     }
