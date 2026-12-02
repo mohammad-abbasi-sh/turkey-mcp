@@ -275,6 +275,12 @@
       "args": [
         "gratis-mcp"
       ]
+    },
+    "watsons": {
+      "command": "uvx",
+      "args": [
+        "watsons-mcp"
+      ]
     }
   }
 }
