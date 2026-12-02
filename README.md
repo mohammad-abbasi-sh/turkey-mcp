@@ -56,6 +56,7 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [defacto-mcp](https://github.com/mohammad-abbasi-sh/defacto-mcp) | www.defacto.com.tr (DeFacto) — product search, full detail, categories, price stats & store locator | 7 | `uvx defacto-mcp` |
 | [sabah-mcp](https://github.com/mohammad-abbasi-sh/sabah-mcp) | www.sabah.com.tr (Sabah) — latest news, breaking news, headlines by section, full articles & keyword search | 7 | `uvx sabah-mcp` |
 | [gratis-mcp](https://github.com/mohammad-abbasi-sh/gratis-mcp) | www.gratis.com (Gratis) — product search, full detail, reviews, categories, brands, price stats & store locator | 9 | `uvx gratis-mcp` |
+| [watsons-mcp](https://github.com/mohammad-abbasi-sh/watsons-mcp) | www.watsons.com.tr (Watsons) — product search, full detail, reviews, categories, brands, price stats & store locator | 10 | `uvx watsons-mcp` |
 
 *One new server every day. Each server ships with tests, fixtures and trilingual docs.*
 
