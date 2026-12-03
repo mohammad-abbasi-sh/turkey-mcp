@@ -1,9 +1,9 @@
 {
   "catalog": "turkey-mcp",
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "counts": {
-    "servers": 46,
-    "tools": 286
+    "servers": 47,
+    "tools": 293
   },
   "site": "https://mohammad-abbasi-sh.github.io/turkey-mcp/",
   "license": "PolyForm Noncommercial 1.0.0",
@@ -3296,6 +3296,82 @@
           "description": "Check whether Watsons is reachable right now",
           "descriptionFa": "بررسی در دسترس بودن watsons.com.tr",
           "descriptionTr": "watsons.com.tr erişilebilir mi kontrolü"
+        }
+      ]
+    },
+    {
+      "id": "koton-mcp",
+      "name": "Koton — product search, detail, categories & prices",
+      "nameTr": "Koton — ürün arama, ürün detayı, kategoriler ve fiyatlar",
+      "summary": "Unofficial read-only MCP server for Koton — Türkiye's big fashion retailer (founded 1988, 500+ stores, 20,000+ SKUs a year): product search, full product detail, categories, price statistics and the store locator.",
+      "summaryFa": "کوتون، خرده‌فروش بزرگ مد ترکیه (از ۱۹۸۸، بیش از ۵۰۰ فروشگاه، بیش از ۲۰٬۰۰۰ کالا در سال؛ ۲٫۹۴ میلیون بازدید در ماه): جست‌وجوی محصول با کلیدواژهٔ ترکی (۳٬۳۱۵ پیراهن)، جزئیات کامل یک محصول (قیمت روز به لیر، موجودی، رنگ، سایزها با SKU هر سایز، دسته‌ها و فصل)، فهرست ۳۱۱ دسته، آمار قیمت یک جست‌وجو یا دسته و مکان‌یاب فروشگاه‌ها (۳۹۳ فروشگاه، ۶۲ فروشگاه در استانبول). محدودیت صادقانه: سایت نظر مشتری ندارد و سابقهٔ تخفیف هر محصول را نشان نمی‌دهد.",
+      "summaryTr": "Türkiye'nin büyük moda perakendecisi Koton (1988'den beri, 500+ mağaza, yılda 20.000+ ürün; ayda 2,94M ziyaret): Türkçe anahtar kelimeyle ürün arama (3.315 elbise), bir ürünün tam detayı (TL güncel fiyat, stok, renk, SKU'lu bedenler, kategoriler ve sezon), 311 kategorilik dizin, bir arama veya kategori için fiyat istatistikleri ve mağaza bulucu (393 mağaza, İstanbul'da 62 mağaza). Dürüst sınır: sitede müşteri yorumu yok ve ürün başına indirim geçmişi gösterilmiyor.",
+      "category": "shopping",
+      "tags": [
+        "shopping",
+        "turkey",
+        "read-only"
+      ],
+      "source": "catalog",
+      "featured": false,
+      "accountActions": false,
+      "version": "pending",
+      "health": "verified",
+      "lastChecked": "2026-12-03",
+      "firstSeen": "2026-12-03",
+      "repo": "https://github.com/mohammad-abbasi-sh/koton-mcp",
+      "pypi": "koton-mcp",
+      "url": "https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/koton-mcp",
+      "markdown": "https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/md/koton-mcp",
+      "install": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "koton-mcp"
+        ]
+      },
+      "tools": [
+        {
+          "name": "koton_search_products",
+          "description": "Search Koton products by Turkish keyword (3,315 for 'elbise'), 24 per page, sortable by price/newest",
+          "descriptionFa": "جست‌وجوی محصول با کلیدواژهٔ ترکی (۲۴ محصول در صفحه، مرتب‌سازی با قیمت/تازگی)",
+          "descriptionTr": "Türkçe anahtar kelimeyle ürün arama (sayfa başına 24 ürün, fiyata/yeniliğe göre sıralama)"
+        },
+        {
+          "name": "koton_get_product",
+          "description": "Full detail of one product (URL or path): live TRY price, availability, brand, colour, sizes + per-size SKUs, categories",
+          "descriptionFa": "جزئیات کامل یک محصول: قیمت روز، موجودی، رنگ، سایزها با SKU",
+          "descriptionTr": "Bir ürünün tam detayı: güncel fiyat, stok, renk, SKU'lu bedenler"
+        },
+        {
+          "name": "koton_category_products",
+          "description": "Products of one category (slug e.g. kadin-elbise), 24 per page, sortable",
+          "descriptionFa": "محصولات یک دسته (۲۴ محصول در صفحه، مرتب‌سازی)",
+          "descriptionTr": "Bir kategorinin ürünleri (sayfa başına 24 ürün, sıralama)"
+        },
+        {
+          "name": "koton_list_categories",
+          "description": "Full category directory from the official sitemap (311 categories, by group)",
+          "descriptionFa": "فهرست کامل دسته‌ها: ۳۱۱ دسته در گروه‌ها",
+          "descriptionTr": "Tam kategori dizini: gruplarda 311 kategori"
+        },
+        {
+          "name": "koton_price_stats",
+          "description": "Price statistics for a search or a category: min/median/mean/max, cheapest + most expensive",
+          "descriptionFa": "آمار قیمت یک جست‌وجو یا دسته (کمینه/میانه/میانگین/بیشینه، لیر)",
+          "descriptionTr": "Bir arama veya kategori için fiyat istatistikleri (min/medyan/ortalama/maks, TL)"
+        },
+        {
+          "name": "koton_list_stores",
+          "description": "Koton stores from the store locator, optional city filter (393 stores)",
+          "descriptionFa": "فروشگاه‌های کوتون با فیلتر شهر (۳۹۳ فروشگاه)",
+          "descriptionTr": "Şehir filtreli Koton mağazaları (393 mağaza)"
+        },
+        {
+          "name": "koton_health",
+          "description": "Check whether koton.com is reachable right now",
+          "descriptionFa": "بررسی در دسترس بودن koton.com",
+          "descriptionTr": "koton.com erişilebilir mi kontrolü"
         }
       ]
     }
