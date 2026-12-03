@@ -1,6 +1,6 @@
 # Turkey MCP — full catalog
 
-> 46 MCP servers (286 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-12-02 from the live catalog.
+> 47 MCP servers (293 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-12-03 from the live catalog.
 
 ## How to use
 
@@ -938,3 +938,24 @@
 - `watsons_list_stores`: Watsons stores (541), optional city filter
 - `watsons_price_stats`: Price statistics for one category (min/median/mean/max, TRY)
 - `watsons_health`: Check whether Watsons is reachable right now
+
+## koton-mcp
+
+- Title: Koton — product search, detail, categories & prices
+- Category: shopping
+- Summary: Unofficial read-only MCP server for Koton — Türkiye's big fashion retailer (founded 1988, 500+ stores, 20,000+ SKUs a year): product search, full product detail, categories, price statistics and the store locator.
+- Repository: https://github.com/mohammad-abbasi-sh/koton-mcp
+- PyPI: https://pypi.org/project/koton-mcp/
+- Version: pending — health: verified — last checked: 2026-12-03 — in the catalog since: 2026-12-03
+- Install: `claude mcp add --transport stdio --scope user koton -- uvx koton-mcp`
+- Page: https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/koton-mcp
+
+### Tools (7)
+
+- `koton_search_products`: Search Koton products by Turkish keyword (3,315 for 'elbise'), 24 per page, sortable by price/newest
+- `koton_get_product`: Full detail of one product (URL or path): live TRY price, availability, brand, colour, sizes + per-size SKUs, categories
+- `koton_category_products`: Products of one category (slug e.g. kadin-elbise), 24 per page, sortable
+- `koton_list_categories`: Full category directory from the official sitemap (311 categories, by group)
+- `koton_price_stats`: Price statistics for a search or a category: min/median/mean/max, cheapest + most expensive
+- `koton_list_stores`: Koton stores from the store locator, optional city filter (393 stores)
+- `koton_health`: Check whether koton.com is reachable right now
