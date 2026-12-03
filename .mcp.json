@@ -281,6 +281,12 @@
       "args": [
         "watsons-mcp"
       ]
+    },
+    "koton": {
+      "command": "uvx",
+      "args": [
+        "koton-mcp"
+      ]
     }
   }
 }
