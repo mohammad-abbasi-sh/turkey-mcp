@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "note": "Per-server catalog metadata: categories, authored FA/TR strings, first-seen dates (from versioned platform files), PyPI versions, health flags. Updated by add_server.py on every factory run.",
   "servers": {
     "tcmb-mcp": {
@@ -2217,6 +2217,58 @@
       "version": "pending",
       "health": "verified",
       "last_checked": "2026-12-02"
+    },
+    "koton-mcp": {
+      "cat": "shopping",
+      "color": "#7C3AED",
+      "letter": "👔",
+      "featured": false,
+      "account": false,
+      "added": 47,
+      "desc_fa": "کوتون، خرده‌فروش بزرگ مد ترکیه (از ۱۹۸۸، بیش از ۵۰۰ فروشگاه، بیش از ۲۰٬۰۰۰ کالا در سال؛ ۲٫۹۴ میلیون بازدید در ماه): جست‌وجوی محصول با کلیدواژهٔ ترکی (۳٬۳۱۵ پیراهن)، جزئیات کامل یک محصول (قیمت روز به لیر، موجودی، رنگ، سایزها با SKU هر سایز، دسته‌ها و فصل)، فهرست ۳۱۱ دسته، آمار قیمت یک جست‌وجو یا دسته و مکان‌یاب فروشگاه‌ها (۳۹۳ فروشگاه، ۶۲ فروشگاه در استانبول). محدودیت صادقانه: سایت نظر مشتری ندارد و سابقهٔ تخفیف هر محصول را نشان نمی‌دهد.",
+      "desc_tr": "Türkiye'nin büyük moda perakendecisi Koton (1988'den beri, 500+ mağaza, yılda 20.000+ ürün; ayda 2,94M ziyaret): Türkçe anahtar kelimeyle ürün arama (3.315 elbise), bir ürünün tam detayı (TL güncel fiyat, stok, renk, SKU'lu bedenler, kategoriler ve sezon), 311 kategorilik dizin, bir arama veya kategori için fiyat istatistikleri ve mağaza bulucu (393 mağaza, İstanbul'da 62 mağaza). Dürüst sınır: sitede müşteri yorumu yok ve ürün başına indirim geçmişi gösterilmiyor.",
+      "env": null,
+      "tools": {
+        "koton_search_products": {
+          "s": "Search Koton products by Turkish keyword (3,315 for 'elbise'), 24 per page, sortable by price/newest",
+          "sf": "جست‌وجوی محصول با کلیدواژهٔ ترکی (۲۴ محصول در صفحه، مرتب‌سازی با قیمت/تازگی)",
+          "st": "Türkçe anahtar kelimeyle ürün arama (sayfa başına 24 ürün, fiyata/yeniliğe göre sıralama)"
+        },
+        "koton_get_product": {
+          "s": "Full detail of one product (URL or path): live TRY price, availability, brand, colour, sizes + per-size SKUs, categories",
+          "sf": "جزئیات کامل یک محصول: قیمت روز، موجودی، رنگ، سایزها با SKU",
+          "st": "Bir ürünün tam detayı: güncel fiyat, stok, renk, SKU'lu bedenler"
+        },
+        "koton_category_products": {
+          "s": "Products of one category (slug e.g. kadin-elbise), 24 per page, sortable",
+          "sf": "محصولات یک دسته (۲۴ محصول در صفحه، مرتب‌سازی)",
+          "st": "Bir kategorinin ürünleri (sayfa başına 24 ürün, sıralama)"
+        },
+        "koton_list_categories": {
+          "s": "Full category directory from the official sitemap (311 categories, by group)",
+          "sf": "فهرست کامل دسته‌ها: ۳۱۱ دسته در گروه‌ها",
+          "st": "Tam kategori dizini: gruplarda 311 kategori"
+        },
+        "koton_price_stats": {
+          "s": "Price statistics for a search or a category: min/median/mean/max, cheapest + most expensive",
+          "sf": "آمار قیمت یک جست‌وجو یا دسته (کمینه/میانه/میانگین/بیشینه، لیر)",
+          "st": "Bir arama veya kategori için fiyat istatistikleri (min/medyan/ortalama/maks, TL)"
+        },
+        "koton_list_stores": {
+          "s": "Koton stores from the store locator, optional city filter (393 stores)",
+          "sf": "فروشگاه‌های کوتون با فیلتر شهر (۳۹۳ فروشگاه)",
+          "st": "Şehir filtreli Koton mağazaları (393 mağaza)"
+        },
+        "koton_health": {
+          "s": "Check whether koton.com is reachable right now",
+          "sf": "بررسی در دسترس بودن koton.com",
+          "st": "koton.com erişilebilir mi kontrolü"
+        }
+      },
+      "first_seen": "2026-12-03",
+      "version": "pending",
+      "health": "verified",
+      "last_checked": "2026-12-03"
     }
   }
 }
