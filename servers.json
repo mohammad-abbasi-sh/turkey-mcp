@@ -1613,6 +1613,44 @@
      "summary": "Check whether Watsons is reachable right now"
     }
    ]
+  },
+  {
+   "description": "Unofficial read-only MCP server for Koton — Türkiye's big fashion retailer (founded 1988, 500+ stores, 20,000+ SKUs a year): product search, full product detail, categories, price statistics and the store locator.",
+   "name": "koton-mcp",
+   "pypi": "koton-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/koton-mcp",
+   "title": "Koton — product search, detail, categories & prices",
+   "title_tr": "Koton — ürün arama, ürün detayı, kategoriler ve fiyatlar",
+   "tools": [
+    {
+     "name": "koton_search_products",
+     "summary": "Search Koton products by Turkish keyword (3,315 for 'elbise'), 24 per page, sortable by price/newest"
+    },
+    {
+     "name": "koton_get_product",
+     "summary": "Full detail of one product (URL or path): live TRY price, availability, brand, colour, sizes + per-size SKUs, categories"
+    },
+    {
+     "name": "koton_category_products",
+     "summary": "Products of one category (slug e.g. kadin-elbise), 24 per page, sortable"
+    },
+    {
+     "name": "koton_list_categories",
+     "summary": "Full category directory from the official sitemap (311 categories, by group)"
+    },
+    {
+     "name": "koton_price_stats",
+     "summary": "Price statistics for a search or a category: min/median/mean/max, cheapest + most expensive"
+    },
+    {
+     "name": "koton_list_stores",
+     "summary": "Koton stores from the store locator, optional city filter (393 stores)"
+    },
+    {
+     "name": "koton_health",
+     "summary": "Check whether koton.com is reachable right now"
+    }
+   ]
   }
  ]
 }
