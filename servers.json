@@ -1651,6 +1651,44 @@
      "summary": "Check whether koton.com is reachable right now"
     }
    ]
+  },
+  {
+   "description": "Unofficial read-only MCP server for Tatilsepeti — Türkiye's household-name online travel agency: hotel search and detail, tour search with TRY prices, destinations and campaigns.",
+   "name": "tatilsepeti-mcp",
+   "pypi": "tatilsepeti-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/tatilsepeti-mcp",
+   "title": "Tatilsepeti — hotels, tours & campaigns",
+   "title_tr": "Tatilsepeti — oteller, turlar ve kampanyalar",
+   "tools": [
+    {
+     "name": "tatilsepeti_search_hotels",
+     "summary": "Hotels of one destination/theme listing (antalya-otelleri: 29 pages), 30 per page, with rating /10, review count, address and detail URL"
+    },
+    {
+     "name": "tatilsepeti_get_hotel",
+     "summary": "Full detail of one hotel (URL or slug): rating, reviews, amenities, check-in/out, languages, pets policy"
+    },
+    {
+     "name": "tatilsepeti_search_tours",
+     "summary": "Tours of one category (balkan-turlari: 10 pages) with TRY prices and start/end dates, 30 per page"
+    },
+    {
+     "name": "tatilsepeti_get_tour",
+     "summary": "Full detail of one tour (slug e.g. belgrad-turu-tr-165077): price-range text, categories, image"
+    },
+    {
+     "name": "tatilsepeti_list_destinations",
+     "summary": "Destination / theme / tour-category directory from the homepage (35 destinations, 8 tour categories)"
+    },
+    {
+     "name": "tatilsepeti_campaigns",
+     "summary": "Live campaigns from /kampanya (coupon codes and discounts)"
+    },
+    {
+     "name": "tatilsepeti_health",
+     "summary": "Check whether Tatilsepeti is reachable right now"
+    }
+   ]
   }
  ]
 }
