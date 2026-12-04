@@ -1,6 +1,6 @@
 # Turkey MCP — full catalog
 
-> 47 MCP servers (293 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-12-03 from the live catalog.
+> 48 MCP servers (300 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-12-04 from the live catalog.
 
 ## How to use
 
@@ -959,3 +959,24 @@
 - `koton_price_stats`: Price statistics for a search or a category: min/median/mean/max, cheapest + most expensive
 - `koton_list_stores`: Koton stores from the store locator, optional city filter (393 stores)
 - `koton_health`: Check whether koton.com is reachable right now
+
+## tatilsepeti-mcp
+
+- Title: Tatilsepeti — hotels, tours & campaigns
+- Category: travel
+- Summary: Unofficial read-only MCP server for Tatilsepeti — Türkiye's household-name online travel agency: hotel search and detail, tour search with TRY prices, destinations and campaigns.
+- Repository: https://github.com/mohammad-abbasi-sh/tatilsepeti-mcp
+- PyPI: https://pypi.org/project/tatilsepeti-mcp/
+- Version: pending — health: verified — last checked: 2026-12-04 — in the catalog since: 2026-12-04
+- Install: `claude mcp add --transport stdio --scope user tatilsepeti -- uvx tatilsepeti-mcp`
+- Page: https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/tatilsepeti-mcp
+
+### Tools (7)
+
+- `tatilsepeti_search_hotels`: Hotels of one destination/theme listing (antalya-otelleri: 29 pages), 30 per page, with rating /10, review count, address and detail URL
+- `tatilsepeti_get_hotel`: Full detail of one hotel (URL or slug): rating, reviews, amenities, check-in/out, languages, pets policy
+- `tatilsepeti_search_tours`: Tours of one category (balkan-turlari: 10 pages) with TRY prices and start/end dates, 30 per page
+- `tatilsepeti_get_tour`: Full detail of one tour (slug e.g. belgrad-turu-tr-165077): price-range text, categories, image
+- `tatilsepeti_list_destinations`: Destination / theme / tour-category directory from the homepage (35 destinations, 8 tour categories)
+- `tatilsepeti_campaigns`: Live campaigns from /kampanya (coupon codes and discounts)
+- `tatilsepeti_health`: Check whether Tatilsepeti is reachable right now
