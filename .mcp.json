@@ -287,6 +287,12 @@
       "args": [
         "koton-mcp"
       ]
+    },
+    "tatilsepeti": {
+      "command": "uvx",
+      "args": [
+        "tatilsepeti-mcp"
+      ]
     }
   }
 }
