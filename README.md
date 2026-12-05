@@ -59,6 +59,7 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [watsons-mcp](https://github.com/mohammad-abbasi-sh/watsons-mcp) | www.watsons.com.tr (Watsons) — product search, full detail, reviews, categories, brands, price stats & store locator | 10 | `uvx watsons-mcp` |
 | [koton-mcp](https://github.com/mohammad-abbasi-sh/koton-mcp) | www.koton.com (Koton) — product search, full detail, categories, price stats & store locator | 7 | `uvx koton-mcp` |
 | [tatilsepeti-mcp](https://github.com/mohammad-abbasi-sh/tatilsepeti-mcp) | www.tatilsepeti.com (Tatilsepeti) — hotel search & detail, tour search with TRY prices, destinations & live campaigns | 7 | `uvx tatilsepeti-mcp` |
+| [karaca-mcp](https://github.com/mohammad-abbasi-sh/karaca-mcp) | www.karaca.com (Karaca) — product search, full detail, categories, price stats & store locator | 7 | `uvx karaca-mcp` |
 
 *One new server every day. Each server ships with tests, fixtures and trilingual docs.*
 
