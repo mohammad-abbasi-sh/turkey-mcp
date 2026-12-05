@@ -1689,6 +1689,44 @@
      "summary": "Check whether Tatilsepeti is reachable right now"
     }
    ]
+  },
+  {
+   "description": "Unofficial read-only MCP server for Karaca — product search and detail with TRY prices, categories, price statistics and stores.",
+   "name": "karaca-mcp",
+   "pypi": "karaca-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/karaca-mcp",
+   "title": "Karaca — products, prices & stores",
+   "title_tr": "Karaca — ürün arama, TL fiyatlar ve mağazalar",
+   "tools": [
+    {
+     "name": "karaca_search_products",
+     "summary": "Search Karaca products by keyword (tencere: 545 results), 40 per page, with TRY price, stock, rating and review count; server-side sorts"
+    },
+    {
+     "name": "karaca_get_product",
+     "summary": "Full detail of one product (slug or URL): TRY price, stock, rating, reviews, category path and Q&A"
+    },
+    {
+     "name": "karaca_category_products",
+     "summary": "Products of one category (6-kisilik-yemek-takimi: 113 products), 40 per page, with TRY prices and sorts"
+    },
+    {
+     "name": "karaca_list_categories",
+     "summary": "Department directory: 6 departments (Sofra, Mutfak, Küçük Ev Aletleri, Ev ve Yaşam, Hobi Eğlence, Hediye) + special collections"
+    },
+    {
+     "name": "karaca_price_stats",
+     "summary": "Price statistics for a search query or category: min/median/mean/max TRY, in-stock share"
+    },
+    {
+     "name": "karaca_list_stores",
+     "summary": "All 170 Karaca stores in 55 provinces with address, phone, coordinates and hours; filter by city"
+    },
+    {
+     "name": "karaca_health",
+     "summary": "Check whether karaca.com is reachable right now"
+    }
+   ]
   }
  ]
 }
