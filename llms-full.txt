@@ -1,6 +1,6 @@
 # Turkey MCP — full catalog
 
-> 48 MCP servers (300 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-12-04 from the live catalog.
+> 49 MCP servers (307 tools) for Turkish web services, read-only by default — shopping, cars, real estate, travel, finance, news, jobs, food and more. Every server runs locally with uvx, no API key, no account. Generated 2026-12-05 from the live catalog.
 
 ## How to use
 
@@ -980,3 +980,24 @@
 - `tatilsepeti_list_destinations`: Destination / theme / tour-category directory from the homepage (35 destinations, 8 tour categories)
 - `tatilsepeti_campaigns`: Live campaigns from /kampanya (coupon codes and discounts)
 - `tatilsepeti_health`: Check whether Tatilsepeti is reachable right now
+
+## karaca-mcp
+
+- Title: Karaca — products, prices & stores
+- Category: shopping
+- Summary: Unofficial read-only MCP server for Karaca — product search and detail with TRY prices, categories, price statistics and stores.
+- Repository: https://github.com/mohammad-abbasi-sh/karaca-mcp
+- PyPI: https://pypi.org/project/karaca-mcp/
+- Version: pending — health: verified — last checked: 2026-12-05 — in the catalog since: 2026-12-05
+- Install: `claude mcp add --transport stdio --scope user karaca -- uvx karaca-mcp`
+- Page: https://mohammad-abbasi-sh.github.io/turkey-mcp/#/en/tool/karaca-mcp
+
+### Tools (7)
+
+- `karaca_search_products`: Search Karaca products by keyword (tencere: 545 results), 40 per page, with TRY price, stock, rating and review count; server-side sorts
+- `karaca_get_product`: Full detail of one product (slug or URL): TRY price, stock, rating, reviews, category path and Q&A
+- `karaca_category_products`: Products of one category (6-kisilik-yemek-takimi: 113 products), 40 per page, with TRY prices and sorts
+- `karaca_list_categories`: Department directory: 6 departments (Sofra, Mutfak, Küçük Ev Aletleri, Ev ve Yaşam, Hobi Eğlence, Hediye) + special collections
+- `karaca_price_stats`: Price statistics for a search query or category: min/median/mean/max TRY, in-stock share
+- `karaca_list_stores`: All 170 Karaca stores in 55 provinces with address, phone, coordinates and hours; filter by city
+- `karaca_health`: Check whether karaca.com is reachable right now
