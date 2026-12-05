@@ -293,6 +293,12 @@
       "args": [
         "tatilsepeti-mcp"
       ]
+    },
+    "karaca": {
+      "command": "uvx",
+      "args": [
+        "karaca-mcp"
+      ]
     }
   }
 }
