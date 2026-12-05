@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "note": "Per-server catalog metadata: categories, authored FA/TR strings, first-seen dates (from versioned platform files), PyPI versions, health flags. Updated by add_server.py on every factory run.",
   "servers": {
     "tcmb-mcp": {
@@ -2321,6 +2321,58 @@
       "version": "pending",
       "health": "verified",
       "last_checked": "2026-12-04"
+    },
+    "karaca-mcp": {
+      "cat": "shopping",
+      "color": "#B45309",
+      "letter": "🏠",
+      "featured": false,
+      "account": false,
+      "added": 49,
+      "desc_fa": "کاراجا، خرده‌فروش معروف لوازم خانه در ترکیه (ظروف آشپزخانه، سرویس غذاخوری، لوازم برقی کوچک، منسوجات خانگی؛ تأسیس ۱۹۷۳، ۱۷۰ فروشگاه در ۵۵ استان): جست‌وجوی محصول با قیمت به لیر (تنگره: ۵۴۵ نتیجه، ۴۰ محصول در صفحه)، جزئیات کامل یک محصول (قیمت، موجودی، امتیاز، نظرات، مسیر دسته و پرسش‌های متداول)، فهرست دسته‌ها (سرویس غذاخوری ۶ نفره: ۱۱۳ محصول)، ۶ دپارتمان، آمار قیمت (کمینه/میانه/میانگین/بیشینه به لیر) و همهٔ ۱۷۰ فروشگاه با آدرس، تلفن، مختصات و ساعات کاری. محدودیت صادقانه: جستجوی بدون نتیجه ۴۰ محصول جایگزین برمی‌گرداند و ابزارها exact_match=false گزارش می‌دهند؛ قیمت‌ها قیمت‌های جاری فهرست هستند و سابقهٔ تخفیف ندارند؛ متن نظرات به ۳ نظر اول محدود است.",
+      "desc_tr": "Türkiye'nin herkesin bildiği ev gereçleri perakendecisi Karaca (mutfak eşyaları, sofra takımları, küçük ev aletleri, ev tekstili; 1973'te kuruldu, 55 ilde 170 mağaza): TL fiyatlı ürün arama (tencere: 545 sonuç, sayfa başına 40 ürün), bir ürünün tam detayı (fiyat, stok, puan, yorumlar, kategori yolu ve SSS), kategori listeleri (6 kişilik yemek takımı: 113 ürün), 6 departman, fiyat istatistikleri (min/medyan/ortalama/maks, TL) ve adres, telefon, koordinat ve çalışma saatleriyle 170 mağazanın tamamı. Dürüst sınır: eşleşmesiz arama 40 yedek ürün döndürür ve araçlar exact_match=false bildirir; fiyatlar güncel liste fiyatlarıdır, indirim geçmişi yoktur; yorum metni ilk 3 yorumla sınırlıdır.",
+      "env": null,
+      "tools": {
+        "karaca_search_products": {
+          "s": "Search Karaca products by keyword (tencere: 545 results), 40 per page, with TRY price, stock, rating and review count; server-side sorts",
+          "sf": "جست‌وجوی محصول با کلیدواژهٔ ترکی (۴۰ محصول در صفحه، با قیمت به لیر، امتیاز و تعداد نظر)",
+          "st": "Türkçe anahtar kelimeyle ürün arama (sayfa başına 40 ürün, TL fiyat, puan ve yorum sayısıyla)"
+        },
+        "karaca_get_product": {
+          "s": "Full detail of one product (slug or URL): TRY price, stock, rating, reviews, category path and Q&A",
+          "sf": "جزئیات کامل یک محصول: قیمت روز، موجودی، امتیاز، نظرات و پرسش‌های متداول",
+          "st": "Bir ürünün tam detayı: güncel fiyat, stok, puan, yorumlar ve SSS"
+        },
+        "karaca_category_products": {
+          "s": "Products of one category (6-kisilik-yemek-takimi: 113 products), 40 per page, with TRY prices and sorts",
+          "sf": "محصولات یک دسته (۴۰ محصول در صفحه، مرتب‌سازی)",
+          "st": "Bir kategorinin ürünleri (sayfa başına 40 ürün, sıralama)"
+        },
+        "karaca_list_categories": {
+          "s": "Department directory: 6 departments (Sofra, Mutfak, Küçük Ev Aletleri, Ev ve Yaşam, Hobi Eğlence, Hediye) + special collections",
+          "sf": "فهرست دپارتمان‌ها: ۶ دپارتمان + مجموعه‌های ویژه",
+          "st": "Departman dizini: 6 departman + özel koleksiyonlar"
+        },
+        "karaca_price_stats": {
+          "s": "Price statistics for a search query or category: min/median/mean/max TRY, in-stock share",
+          "sf": "آمار قیمت یک جست‌وجو یا دسته (کمینه/میانه/میانگین/بیشینه، لیر)",
+          "st": "Bir arama veya kategori için fiyat istatistikleri (min/medyan/ortalama/maks, TL)"
+        },
+        "karaca_list_stores": {
+          "s": "All 170 Karaca stores in 55 provinces with address, phone, coordinates and hours; filter by city",
+          "sf": "فروشگاه‌های کاراجا با فیلتر شهر (۱۷۰ فروشگاه در ۵۵ استان)",
+          "st": "Şehir filtreli Karaca mağazaları (55 ilde 170 mağaza)"
+        },
+        "karaca_health": {
+          "s": "Check whether karaca.com is reachable right now",
+          "sf": "بررسی در دسترس بودن karaca.com",
+          "st": "karaca.com erişilebilir mi kontrolü"
+        }
+      },
+      "first_seen": "2026-12-05",
+      "version": "pending",
+      "health": "verified",
+      "last_checked": "2026-12-05"
     }
   }
 }
